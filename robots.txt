@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redpupacitadel.github.io/cs2-shader-cache-rebuild-shader-cache-cleanup/sitemap.xml
